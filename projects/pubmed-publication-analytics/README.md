@@ -1,6 +1,10 @@
-# PubMed publication analytics
+# PubMed Publication Analytics
+
+[All projects](../README.md) · [Portfolio home](../../README.md)
 
 **Academic capstone** · Python · SQLite · Pandas · Visualization
+
+**Available materials:** Capstone case study
 
 ## Objective
 Design an analytics pipeline to collect HIV-related publication metadata for January–August 2020 and explore monthly publication counts.
@@ -24,4 +28,3 @@ Historical notebooks contain a retrieval module, database creation and query exa
 ## Reproduction status
 An archived, cleaned notebook is retained privately pending authorship confirmation. Raw article abstracts are not redistributed. Historical publication counts have not been regenerated; PubMed indexing can change over time.
 
-[Back to portfolio](../../README.md)

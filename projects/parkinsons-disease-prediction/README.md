@@ -1,6 +1,10 @@
-# Comparative machine-learning analysis of Parkinson’s disease
+# Parkinson’s Disease Prediction
+
+[All projects](../README.md) · [Portfolio home](../../README.md)
 
 **Collaborative academic case study** · Feature selection · PCA · Cross-validation
+
+**Available materials:** Group case study + reported metrics
 
 ## Objective
 Compare feature-selection approaches and classifiers for classifying Parkinson’s disease from voice-derived measurements.
@@ -23,4 +27,3 @@ Historical model-training code is missing. Repeated observations per participant
 ## Contribution
 Collaborative academic project. The training, testing and reduced-feature datasets and group slides are retained privately pending permissions and exact contribution verification.
 
-[Back to portfolio](../../README.md)

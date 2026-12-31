@@ -1,6 +1,10 @@
-# Adolescent incarceration and adult cognitive outcomes
+# Cognitive Aging & Adolescent Incarceration
+
+[All projects](../README.md) · [Portfolio home](../../README.md)
 
 **Graduate thesis** · R · Regression · Mediation · IPTW
+
+**Available materials:** Thesis summary + historical R code
 
 ## Research question
 How is adolescent incarceration associated with cognitive performance in adulthood, and what role might education and socioeconomic conditions play?
@@ -20,4 +24,3 @@ Anita Aimufia developed the research question and hypotheses, reviewed the liter
 ## Limitations
 Observational results do not establish causation. The exact variables, analytic sample and model outputs require revalidation before reproduction. The archived R script is supplied as historical work and has not been rerun end to end. The original thesis and respondent records are not redistributed.
 
-[Back to portfolio](../../README.md)

@@ -1,6 +1,10 @@
-# Spotify track popularity analysis
+# Spotify Music Analytics
+
+[All projects](../README.md) · [Portfolio home](../../README.md)
 
 **Collaborative academic project** · SAS · R · Regression · Model selection
+
+**Available materials:** Group case study
 
 ## Objective
 Explore how track audio characteristics and genre categories relate to popularity. This non-healthcare project demonstrates transferable statistical analysis of entertainment and consumer-oriented data.
@@ -18,4 +22,3 @@ The recovered SAS and R materials document these methods. A historical SAS scrip
 ## Contribution and limitations
 Collaborative academic project. The group code is retained privately until authorship and redistribution permissions are confirmed. The data and historical model estimates have not been rerun.
 
-[Back to portfolio](../../README.md)

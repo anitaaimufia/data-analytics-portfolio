@@ -1,6 +1,10 @@
-# Healthcare market intelligence
+# Healthcare Market Intelligence
+
+[All projects](../README.md) · [Portfolio home](../../README.md)
 
 **Research externship** · Market research · Competitive analysis · Strategic recommendations
+
+**Available materials:** Externship case study
 
 ## Objective
 Assess market positioning, competitors and potential partnerships in a healthcare-focused market research externship.
@@ -17,4 +21,3 @@ Market and industry research, competitive analysis, synthesis of secondary data,
 ## Contribution and confidentiality
 Final analysis presentation prepared by Anita Aimufia. This portfolio page summarizes the type of work without disclosing the client's original materials, proprietary recommendations, or unverified historic market figures. The full deliverable is withheld pending permission.
 
-[Back to portfolio](../../README.md)

@@ -1,6 +1,10 @@
-# Drug relapse time-to-event analysis
+# Drug Relapse Survival Analysis
+
+[All projects](../README.md) · [Portfolio home](../../README.md)
 
 **Collaborative academic project** · SAS · Kaplan–Meier · Cox regression
+
+**Available materials:** Group case study + reported estimates
 
 ## Research question
 How do treatment and other covariates relate to time-to-relapse outcomes?
@@ -21,4 +25,3 @@ These are historical group-model outputs, not independently reproduced estimates
 ## Contribution and reproduction status
 Collaborative academic project. Recovered group code and result tables are retained privately; individual contributions must be confirmed before attributing specific analyses. The dataset is not redistributed.
 
-[Back to portfolio](../../README.md)

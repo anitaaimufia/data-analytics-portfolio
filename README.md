@@ -1,31 +1,45 @@
-# Anita Aimufia | Data Analytics & Biostatistics
+# Anita Aimufia — Data Analytics Portfolio
 
-I am a data analytics professional with graduate training in biostatistics and public health, and professional experience in data validation, healthcare revenue litigation, and analytical reporting. I am interested in general data analytics, statistical analysis, business intelligence, and health research.
+Data analytics and biostatistics | M.S. Public Health training | SQL, Python, R, SAS, Excel and Power BI
 
-## Selected projects
+I apply statistical and analytical methods to questions across general data analytics, healthcare, research and business intelligence.
 
-| Project | Methods and tools | Project type |
+## Start here
+
+- **General data analytics:** [Hospital Readmission Analytics](projects/hospital-readmission-analytics/README.md) — ongoing multi-tool independent project with its own repository.
+- **Statistical analysis:** [Cognitive Aging & Adolescent Incarceration](projects/incarceration-and-cognitive-aging/README.md) — master's thesis, selected findings and historical R code.
+- **Business-oriented analytics:** [Spotify Music Analytics](projects/spotify-music-analytics/README.md) — regression and exploratory analysis of track popularity.
+
+## Explore all nine projects
+
+Choose a project below. Each page explains the question, approach, available results, project type and review limitations.
+
+### General & business analytics
+
+| Project | Skills demonstrated | Available materials |
 |---|---|---|
-| [Adolescent incarceration and adult cognitive outcomes](projects/incarceration-and-cognitive-aging/README.md) | R · Regression · Mediation · IPTW | Graduate thesis |
-| [Infant birthweight regression analysis](projects/infant-birthweight-analysis/README.md) | Stata · Multiple regression · Diagnostics | Individual academic project |
-| [Spotify track popularity analysis](projects/spotify-music-analytics/README.md) | SAS · R · Regression · Model selection | Collaborative academic project |
-| [Drug relapse time-to-event analysis](projects/drug-relapse-survival-analysis/README.md) | SAS · Kaplan–Meier · Cox regression | Collaborative academic project |
-| [Lifestyle factors and cardiometabolic markers](projects/nhanes-cardiometabolic-analysis/README.md) | R · MANOVA · MANCOVA · Post-hoc contrasts | Collaborative academic project |
-| [PubMed publication analytics](projects/pubmed-publication-analytics/README.md) | Python · SQLite · Pandas · Visualization | Academic capstone |
-| [Comparative machine-learning analysis of Parkinson’s disease](projects/parkinsons-disease-prediction/README.md) | Feature selection · PCA · Cross-validation | Collaborative academic case study |
-| [Healthcare market intelligence](projects/healthcare-market-intelligence/README.md) | Market research · Competitive analysis · Strategic recommendations | Research externship |
-| [Hospital readmission analytics](projects/hospital-readmission-analytics/README.md) | SQL · Python · R · SAS · Power BI | Ongoing independent project |
+| [Spotify Music Analytics](projects/spotify-music-analytics/README.md) | SAS · R · Regression | Group case study |
+| [PubMed Publication Analytics](projects/pubmed-publication-analytics/README.md) | Python · SQLite · Visualization | Capstone case study |
+| [Hospital Readmission Analytics](projects/hospital-readmission-analytics/README.md) | SQL · Python · Power BI | Ongoing; dedicated repository |
+| [Healthcare Market Intelligence](projects/healthcare-market-intelligence/README.md) | Market research · Competitive analysis | Externship case study |
 
-## Technical toolkit
-- Data management: Excel, SQL, Python
-- Statistical analysis: R, SAS, Stata
-- Visualization and reporting: Power BI, Excel, Python, R
-- Methods: exploratory analysis, regression, survival analysis, multivariate statistics and model evaluation
+### Research & statistics
 
-## Portfolio notes
-This portfolio brings together original academic and independent work. Historical findings are identified as such; group work is expressly credited as collaborative and does not imply independent authorship. Where the original analysis cannot be reproduced or shared, the project is presented as a case study. Raw research data, private reports, credentials and unapproved group materials are not included.
+| Project | Skills demonstrated | Available materials |
+|---|---|---|
+| [Cognitive Aging & Adolescent Incarceration](projects/incarceration-and-cognitive-aging/README.md) | R · Regression · Mediation · IPTW | Thesis summary + historical R code |
+| [Drug Relapse Survival Analysis](projects/drug-relapse-survival-analysis/README.md) | SAS · Kaplan–Meier · Cox models | Group case study + reported estimates |
+| [Cardiometabolic Health Analysis (NHANES)](projects/nhanes-cardiometabolic-analysis/README.md) | R · MANOVA · MANCOVA | Group case study |
+| [Infant Birthweight Analysis](projects/infant-birthweight-analysis/README.md) | Stata · Regression · Diagnostics | Individual case study |
 
-## Previous learning folders
-The original repository learning folders remain available: [exploratory analysis](project1_eda), [regression](project2_regression), [SQL](project3_sql), [visualization](project4_visualization), and [longitudinal modeling](project5_longitudinal_model).
+### Machine learning
+
+| Project | Skills demonstrated | Available materials |
+|---|---|---|
+| [Parkinson’s Disease Prediction](projects/parkinsons-disease-prediction/README.md) | Feature selection · Classification | Group case study + reported metrics |
+
+## About the portfolio
+
+Projects are labeled by what is available. Historical code has not been rerun end to end; case studies summarize documented work and are not presented as runnable repositories. Group results are attributed as collaborative, and sensitive data and unapproved materials are withheld.
 
 [GitHub profile](https://github.com/anitaaimufia)

@@ -1,6 +1,10 @@
-# Infant birthweight regression analysis
+# Infant Birthweight Analysis
+
+[All projects](../README.md) · [Portfolio home](../../README.md)
 
 **Individual academic project** · Stata · Multiple regression · Diagnostics
+
+**Available materials:** Individual case study
 
 ## Research question
 Which maternal characteristics are associated with infant birthweight, and how do maternal age and weight relate to the outcome?
@@ -17,4 +21,3 @@ Individual project by Anita Aimufia.
 ## Reproduction status
 The original Stata do-file and report have been retained privately. A recovered dataset contains a differently named maternal-weight variable and a different row count from that described in the report; equivalence is not established. No patient-level records are redistributed.
 
-[Back to portfolio](../../README.md)

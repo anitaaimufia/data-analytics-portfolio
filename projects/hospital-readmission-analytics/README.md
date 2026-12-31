@@ -1,6 +1,10 @@
-# Hospital readmission analytics
+# Hospital Readmission Analytics
+
+[All projects](../README.md) · [Portfolio home](../../README.md)
 
 **Ongoing independent project** · SQL · Python · R · SAS · Power BI
+
+**Available materials:** Ongoing; dedicated repository
 
 ## Objective
 Explore encounter characteristics, length of stay and readmission outcomes as a multi-tool independent analytics project.
@@ -12,4 +16,3 @@ Data import, querying, exploratory analysis, descriptive statistics and dashboar
 [View the dedicated Hospital Readmission Analytics repository](https://github.com/anitaaimufia/hospital-readmission-analytics).
 
 
-[Back to portfolio](../../README.md)

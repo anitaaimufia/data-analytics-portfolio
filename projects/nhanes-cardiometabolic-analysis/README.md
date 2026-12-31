@@ -1,6 +1,10 @@
-# Lifestyle factors and cardiometabolic markers
+# Cardiometabolic Health Analysis (NHANES)
+
+[All projects](../README.md) · [Portfolio home](../../README.md)
 
 **Collaborative academic project** · R · MANOVA · MANCOVA · Post-hoc contrasts
+
+**Available materials:** Group case study
 
 ## Objective
 Investigate associations of BMI category and smoking status with total cholesterol, white blood cell count and fasting plasma glucose in an adult NHANES-based analytic dataset.
@@ -17,4 +21,3 @@ The report documents departures from multivariate normality, unequal covariance 
 ## Contribution
 Collaborative academic project. Group code and records are retained privately pending attribution and data-sharing review.
 
-[Back to portfolio](../../README.md)
