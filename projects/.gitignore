@@ -1,0 +1,9 @@
+**/data/*
+!**/data/README.md
+**/outputs/
+**/*.db
+**/*.sqlite
+**/.env
+**/.Rhistory
+**/.RData
+**/.ipynb_checkpoints/
